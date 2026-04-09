@@ -1,8 +1,8 @@
-#  TEKTAL WEB — BACKEND DOCUMENTATION (MVP)
+#  TEKTAL — BACKEND DOCUMENTATION (MVP)
 
 ## 1. Introduction
 
-Tektal Web est une application permettant aux utilisateurs (principalement des étudiants) de créer, partager et suivre des chemins visuels (vidéo + étapes) afin d’atteindre une destination facilement.
+Tektal  est une application permettant aux utilisateurs (principalement des étudiants) de créer, partager et suivre des chemins visuels (vidéo + étapes) afin d’atteindre une destination facilement.
 
 Ce document décrit le backend du MVP, son architecture, ses endpoints et son fonctionnement.
 ________________________________****________________________________
@@ -86,20 +86,20 @@ ____________________________****____________________________
 
 ## 7. Endpoints Auth
 
+### 7.1 Création de compte
 POST /api/auth/users/
-Création de compte
 
+### 7.2 Activation du compte
 POST /api/auth/users/activation/
-Activation du compte
 
+### 7.3 Connexion (JWT)
 POST /api/token/
-Connexion (JWT)
 
+### 7.4 Refresh token
 POST /api/token/refresh/
-Refresh token
 
+### 7.5 Profil utilisateur
 GET /api/auth/users/me/
-Profil utilisateur
 
 ___________________________****___________________________
 
