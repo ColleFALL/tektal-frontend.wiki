@@ -76,6 +76,7 @@ src/
 * MesChemins
 * Recherche
 * Profil
+* Aide
 * EditProfil
 * Parametres
 * PathConfirmation
@@ -208,12 +209,6 @@ Le frontend est conçu pour fonctionner avec une API Django REST.
 
  Les endpoints backend sont déjà documentés dans le projet backend.
 
-### À faire :
-
-* connecter les endpoints via Axios
-* gérer les réponses API
-* gérer les erreurs
-
 ---
 
 ## 10. Gestion de l’authentification (à implémenter)
@@ -247,24 +242,14 @@ Objectif :
 
 ## 12. État actuel du projet
 
-* UI complète ✔️
-* Navigation fonctionnelle ✔️
-* Structure scalable ✔️
-* API non connectée ❌
-* Auth non implémentée ❌
+* UI complète 
+* Navigation fonctionnelle 
+* Structure scalable 
+* API  connectée 
+* Auth  implémentée 
 
 ---
 
-## 13. Améliorations futures
-
-* Connexion au backend
-* Gestion JWT
-* Interceptors Axios
-* Protection des routes
-* Optimisation UX/UI
-* Gestion des erreurs
-
----
 
 ## 14. Bonnes pratiques
 
